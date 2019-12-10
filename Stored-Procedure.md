@@ -4,3 +4,5 @@
 **Artigos**<br>
 
 [SQL Server stored procedures for beginners](https://www.sqlshack.com/sql-server-stored-procedures-for-beginners/) <br>
+[Introdução aos Stored Procedures no SQL Server](https://www.devmedia.com.br/introducao-aos-stored-procedures-no-sql-server/7904) <br>
+[Creating and using CRUD stored procedures](https://www.sqlshack.com/creating-using-crud-stored-procedures/) <br>
