@@ -6,3 +6,7 @@
 [SQL Server stored procedures for beginners](https://www.sqlshack.com/sql-server-stored-procedures-for-beginners/) <br>
 [Introdução aos Stored Procedures no SQL Server](https://www.devmedia.com.br/introducao-aos-stored-procedures-no-sql-server/7904) <br>
 [Creating and using CRUD stored procedures](https://www.sqlshack.com/creating-using-crud-stored-procedures/) <br>
+[Creating and using CRUD stored procedures](https://www.sqlshack.com/creating-using-crud-stored-procedures/) <br>
+[Partial stored procedures in SQL Server](https://www.sqlshack.com/partial-stored-procedures-in-sql-server/) <br>
+[Functions vs stored procedures in SQL Server](https://www.sqlshack.com/functions-vs-stored-procedures-sql-server/) <br>
+[Functions and stored procedures comparisons in SQL Server](https://www.sqlshack.com/functions-stored-procedures-comparisons-sql-server/) <br>
