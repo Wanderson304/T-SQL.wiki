@@ -10,3 +10,4 @@
 [Partial stored procedures in SQL Server](https://www.sqlshack.com/partial-stored-procedures-in-sql-server/) <br>
 [Functions vs stored procedures in SQL Server](https://www.sqlshack.com/functions-vs-stored-procedures-sql-server/) <br>
 [Functions and stored procedures comparisons in SQL Server](https://www.sqlshack.com/functions-stored-procedures-comparisons-sql-server/) <br>
+[Restricting and monitoring SQL Server data access with SQL views and stored procedures](https://www.sqlshack.com/restricting-and-monitoring-data-access-with-views-and-procedures/) <br>
