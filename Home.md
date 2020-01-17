@@ -1,10 +1,1 @@
-
-T-SQL
-
-**Tutorias e artigos**
-
-[Trabalhando com datas](http://www.macoratti.net/14/06/tsql_tdh1.htm) <br>
-[Criar tabela a partir de uma consulta](https://consultabd.wordpress.com/2014/11/10/criando-tabela-com-select-into/) <br>
-[SQL Anotações Profissionais](https://goalkicker.com/SQLBook/SQLNotesForProfessionals.pdf)<br>
-[SQL Comandos para Relatórios  e Formulários](http://wiki.icmc.usp.br/images/9/9b/SCC0241211DMLP02.pdf) <br>
-[Escrevendo queries otimizadas no SQL Server](https://www.devmedia.com.br/escrevendo-queries-otimizadas-no-sql-server/20403) <br>
+Home
