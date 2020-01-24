@@ -2,4 +2,4 @@
 **Sites e Blogs**
 
 [SQL Shack](https://www.sqlshack.com) <br>
-[Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/)  SQL Joins Tutorial / Joins / <br>
+[Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/)  SQL Joins Tutorial / Joins / SQL Inner Joins Example <br>
