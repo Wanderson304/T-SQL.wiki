@@ -3,4 +3,4 @@
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
-SQL Tutorial on Decision Making Statements / OK<br>
+Sql Server Advanced Tutorial / ...<br>
