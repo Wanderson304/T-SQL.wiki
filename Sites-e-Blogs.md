@@ -3,4 +3,4 @@
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
-SQL Server Management Studio / ... <br>
+SQL Server Management Studio / OK <br>
