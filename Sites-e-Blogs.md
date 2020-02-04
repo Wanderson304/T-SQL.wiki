@@ -3,4 +3,4 @@
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
-Sql Server Advanced Tutorial / cursores/ - ... <br>
+Sql Server Advanced Tutorial / cursores/ - Dynamic Cursor ... <br>
