@@ -3,4 +3,4 @@
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
-Sql Server Advanced Tutorial / cursores/ - Fast_Forward Cursor ... <br>
+Sql Server Advanced Tutorial / Transactions/ Transactions ... <br>
