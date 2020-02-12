@@ -3,4 +3,4 @@
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
-SQL Tutorial on Aggregate Functions / MIN <br>
+SQL Tutorial on Aggregate Functions / STDEV <br>
