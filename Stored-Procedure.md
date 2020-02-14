@@ -12,3 +12,4 @@
 [Functions and stored procedures comparisons in SQL Server](https://www.sqlshack.com/functions-stored-procedures-comparisons-sql-server/) <br>
 [Restricting and monitoring SQL Server data access with SQL views and stored procedures](https://www.sqlshack.com/restricting-and-monitoring-data-access-with-views-and-procedures/) <br>
 [Database Level DDL Triggers for Views, Procedures and Functions](https://www.sqlshack.com/database-level-ddl-triggers-for-views-procedures-and-functions/) <br>
+
