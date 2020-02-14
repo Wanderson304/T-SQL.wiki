@@ -13,3 +13,14 @@
 [Restricting and monitoring SQL Server data access with SQL views and stored procedures](https://www.sqlshack.com/restricting-and-monitoring-data-access-with-views-and-procedures/) <br>
 [Database Level DDL Triggers for Views, Procedures and Functions](https://www.sqlshack.com/database-level-ddl-triggers-for-views-procedures-and-functions/) <br>
 
+[Introduction to Stored Procedures in SQL Server](https://www.tutorialgateway.org/stored-procedures-in-sql/) <br>
+[SELECT Stored Procedure in SQL Server](https://www.tutorialgateway.org/select-stored-procedure-in-sql-server/) <br>
+[INSERT Stored Procedure in SQL Server](https://www.tutorialgateway.org/insert-stored-procedure-in-sql-server/) <br>
+[UPDATE Stored Procedure in SQL Server](https://www.tutorialgateway.org/update-stored-procedure-in-sql-server/) <br>
+[Input Parameters in SQL Stored Procedure](https://www.tutorialgateway.org/input-parameters-in-sql-stored-procedure/) <br>
+[Output Parameters in SQL Stored Procedure](https://www.tutorialgateway.org/output-parameters-in-sql-stored-procedure/) <br>
+[Return Values in SQL Stored Procedure](https://www.tutorialgateway.org/return-values-in-sql-stored-procedure/) <br>
+[Insert Stored Procedure result into Temporary Table in SQL](https://www.tutorialgateway.org/insert-stored-procedure-result-into-temporary-table-in-sql/) <br>
+[Useful System Stored Procedures in SQL](https://www.tutorialgateway.org/useful-system-stored-procedures-in-sql/) <br>
+
+
