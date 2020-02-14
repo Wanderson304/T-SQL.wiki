@@ -3,4 +3,4 @@
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
-Logical Functions / ... <br>
+Learn SQL Analytic Function / ... <br>
