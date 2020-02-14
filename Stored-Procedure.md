@@ -3,6 +3,7 @@
 
 **Artigos**<br>
 
+[Funções definida pelo usuário](https://docs.microsoft.com/pt-br/sql/relational-databases/user-defined-functions/user-defined-functions?view=sql-server-ver15) <br>
 [SQL Server stored procedures for beginners](https://www.sqlshack.com/sql-server-stored-procedures-for-beginners/) <br>
 [Introdução aos Stored Procedures no SQL Server](https://www.devmedia.com.br/introducao-aos-stored-procedures-no-sql-server/7904) <br>
 [Creating and using CRUD stored procedures](https://www.sqlshack.com/creating-using-crud-stored-procedures/) <br>
