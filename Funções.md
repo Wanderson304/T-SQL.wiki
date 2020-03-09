@@ -12,6 +12,12 @@
 [SQL Server Functions: The Basics](https://www.red-gate.com/simple-talk/sql/t-sql-programming/sql-server-functions-the-basics/) <br>
 [Four ways to improve scalar function performance in SQL Server](https://www.mssqltips.com/sqlservertip/5864/four-ways-to-improve-scalar-function-performance-in-sql-server/) <br>
 
+[Funções Definidas pelo Usuário - Função Escalar no SQL Server - Parte 01](https://www.youtube.com/watch?v=ymCe-d7ttLU&t=219s) <br>
+[Funções Definidas pelo Usuário - Valor de Tabela Embutida - SQL Server - Parte 02](https://www.youtube.com/watch?v=-umbaVt5-KI)<br>
+[Funções Definidas pelo Usuário - Valor de Tabela com Várias Instruções - SQL Server - Parte 03](https://www.youtube.com/watch?v=Jl6ypUqtOyk) <br>
+
+
+
 
 
 
