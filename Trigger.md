@@ -10,6 +10,7 @@
 [Creating a SQL Server audit using SQL Server Extended Events and Triggers](https://www.sqlshack.com/creating-a-sql-server-audit-using-sql-server-extended-events-and-triggers/) <br>
 [Database Level DDL Triggers on Tables](https://www.sqlshack.com/database-level-ddl-trigger-over-the-table/) <br>
 
+**Exemplos - Trigger em T-SQL**
 
 
 
