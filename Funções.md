@@ -17,7 +17,4 @@
 [Funções Definidas pelo Usuário - Valor de Tabela com Várias Instruções - SQL Server - Parte 03](https://www.youtube.com/watch?v=Jl6ypUqtOyk) <br>
 
 
-
-
-
-
+**Exemplos - Funções em T-SQL**
