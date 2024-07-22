@@ -8,3 +8,5 @@
 [Escrevendo queries otimizadas no SQL Server](https://www.devmedia.com.br/escrevendo-queries-otimizadas-no-sql-server/20403) <br>
 [SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS](https://www.alura.com.br/artigos/join-em-sql) - [[TOP]]<br>
 [SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS](https://www.youtube.com/watch?v=xFyjI0TgSOQ&list=PLn_z5E4dh_LgWmEGn2lcdOp5TDKw6nkde&index=4) - Explicação em 40:22 [[TOP]]<br>
+[Funções de agregação com GROUP BY no SQL, como utiliza-las ?](https://www.alura.com.br/artigos/utilizando-funcoes-de-agregacao-com-group-by-sql) <br>
+[SQL SELECT: select count(*), count(1) e count(nome) — a batalha das funções count no SQL](https://www.alura.com.br/artigos/select-count-count1-e-countnome-a-batalha-dos-counts-de-sql) <br>
