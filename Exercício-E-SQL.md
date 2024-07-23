@@ -1,6 +1,6 @@
 **Exercício E SQL**
 
-[Plataforma de execicio](https://platform.stratascratch.com/coding?code_type=1) <br>
+[Plataforma de execicio](https://platform.stratascratch.com/coding?code_type=1) - [[TENTE ZERAR ESS APLATAFORMA]]<br>
 
 [Prática de SQL para estudantes: 11 exercícios práticos de SQL básico com soluções](https://learnsql.com.br/blog/pratica-de-sql-para-estudantes-11-exercicios-praticos-de-sql-basico-com-solucoes/) <br>
 [Exercícios de Análise de Dados no SQL](https://www.youtube.com/watch?v=UDDnK4Nvb8I) <br>
