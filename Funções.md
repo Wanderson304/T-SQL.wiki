@@ -15,6 +15,7 @@
 [Funções Definidas pelo Usuário - Função Escalar no SQL Server - Parte 01](https://www.youtube.com/watch?v=ymCe-d7ttLU&t=219s) <br>
 [Funções Definidas pelo Usuário - Valor de Tabela Embutida - SQL Server - Parte 02](https://www.youtube.com/watch?v=-umbaVt5-KI)<br>
 [Funções Definidas pelo Usuário - Valor de Tabela com Várias Instruções - SQL Server - Parte 03](https://www.youtube.com/watch?v=Jl6ypUqtOyk) <br>
-
+[Função RANK()](https://learnsql.com.br/blog/qual-e-a-funcao-do-rank-em-sql-e-como-voce-a-utiliza/) <br>
+[Funções LAG e LEAD em SQL](https://learnsql.com.br/blog/funcoes-lag-e-lead-em-sql/) <br>
 
 **Exemplos - Funções em T-SQL**
