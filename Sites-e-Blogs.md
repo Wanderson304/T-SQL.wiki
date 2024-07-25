@@ -2,7 +2,7 @@
 **Sites e Blogs**
 
 [SQL lite onlin](https://sqliteonline.com/) - [[Plataforma On-line para aprender SQL]] - [[TOP]]<br>
-[LearnSQL](https://learnsql.com.br/cadastre-se/) - [Paga mas é TOP]]<br>
+[LearnSQL](https://learnsql.com.br/cadastre-se/) - [[Paga mas é TOP]]<br>
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
