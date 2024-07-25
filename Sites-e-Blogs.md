@@ -5,7 +5,7 @@ Associado a [Exercício e SQL](https://github.com/Wanderson304/T-SQL/wiki/Exerc%
 
 
 [SQL lite onlin](https://sqliteonline.com/) - [[Plataforma On-line para aprender SQL]] - [[TOP]]<br>
-[LearnSQL](https://learnsql.com.br/cadastre-se/) - [[Paga mas é TOP]]<br>
+[LearnSQL](https://learnsql.com.br/cadastre-se/) - [[Paga mas é TOP - SE CADASTRE]]<br>
 [Plataforma de execicio](https://platform.stratascratch.com/coding?code_type=1) - [[TENTE ZERAR ESS APLATAFORMA]]<br>
 
 [SQL Shack](https://www.sqlshack.com) <br>
