@@ -3,8 +3,10 @@
 
 Associado a [Exercício e SQL](https://github.com/Wanderson304/T-SQL/wiki/Exerc%C3%ADcio-E-SQL) <br>
 
+
 [SQL lite onlin](https://sqliteonline.com/) - [[Plataforma On-line para aprender SQL]] - [[TOP]]<br>
 [LearnSQL](https://learnsql.com.br/cadastre-se/) - [[Paga mas é TOP]]<br>
+[Plataforma de execicio](https://platform.stratascratch.com/coding?code_type=1) - [[TENTE ZERAR ESS APLATAFORMA]]<br>
 
 [SQL Shack](https://www.sqlshack.com) <br>
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
