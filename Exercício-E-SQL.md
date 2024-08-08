@@ -6,4 +6,5 @@
 [Exercícios de Análise de Dados no SQL](https://www.youtube.com/watch?v=UDDnK4Nvb8I) <br>
 [Exercícios Práticos de Análises de Dados com SQL](https://www.youtube.com/watch?v=2ZrDHGDCoCc) <br>
 [Trabalhando como Analista de Dados (com SQL)](https://www.youtube.com/watch?v=4RHoIPWCaYA) <br>
+[Teste de SQL para ANALISTA JÚNIOR: se prepare para a entrevista!](https://www.youtube.com/watch?v=ABD6WsLVyNY) <br>
 [Resolvendo Desafios de SQL para Analista de Dados das Big Techs (Amazon e Apple) (Nível Iniciante)](https://www.youtube.com/watch?v=FS6GTYJjEMk) <br>
