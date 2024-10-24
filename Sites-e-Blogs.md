@@ -3,7 +3,9 @@
 
 Associado a [Exercício e SQL](https://github.com/Wanderson304/T-SQL/wiki/Exerc%C3%ADcio-E-SQL) <br>
 
+[Tech Brothers](https://www.techbrothersit.com/) - [[Vários tutorias]]<br>
 [Vários tutorias T-SQL](https://www.mssqltips.com/sqlservertutorial/160/sql-server-stored-procedure-tutorial/#) - [[Veja a aba T-SQL]] <br>
+
 [SQL lite onlin](https://sqliteonline.com/) - [[Plataforma On-line para aprender SQL]] - [[TOP]]<br>
 [LearnSQL](https://learnsql.com.br/cadastre-se/) - [[Paga mas é TOP - SE CADASTRE]]<br>
 [Plataforma de execicio](https://platform.stratascratch.com/coding?code_type=1) - [[TENTE ZERAR ESS APLATAFORMA]]<br>
@@ -13,6 +15,5 @@ Associado a [Exercício e SQL](https://github.com/Wanderson304/T-SQL/wiki/Exerc%
 [SQLzoo](https://sqlzoo.net/wiki/SELECT_basics) - [[Aprender sql rápido e com exemplos]]<br>
 [Vários artigos](https://learnsql.com.br/blog/) <br>
 
-[Tech Brothers](https://www.techbrothersit.com/) - [[Vários tutorias]]<br>
-[zappysys](https://zappysys.com/) - Ferramentas de integração<br>
+[zappysys](https://zappysys.com/) - [[Ferramentas de integração]]<br>
 [ssis talk](https://www.ssistalk.com/) - [[Vários tutorias]]<br>
