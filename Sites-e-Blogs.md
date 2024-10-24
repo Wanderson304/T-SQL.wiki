@@ -12,3 +12,7 @@ Associado a [Exercício e SQL](https://github.com/Wanderson304/T-SQL/wiki/Exerc%
 [Tutorial Gateway - SQL](https://www.tutorialgateway.org/sql/) <br>
 [SQLzoo](https://sqlzoo.net/wiki/SELECT_basics) - [[Aprender sql rápido e com exemplos]]<br>
 [Vários artigos](https://learnsql.com.br/blog/) <br>
+
+[Tech Brothers](https://www.techbrothersit.com/) - [[Vários tutorias]]<br>
+[zappysys](https://zappysys.com/) - Ferramentas de integração<br>
+[ssis talk](https://www.ssistalk.com/) - [[Vários tutorias]]<br>
