@@ -3,7 +3,7 @@
 
 Associado a [Exercício e SQL](https://github.com/Wanderson304/T-SQL/wiki/Exerc%C3%ADcio-E-SQL) <br>
 
-
+[Vários tutorias T-SQL](https://www.mssqltips.com/sqlservertutorial/160/sql-server-stored-procedure-tutorial/#) - [[Veja a aba T-SQL]] <br>
 [SQL lite onlin](https://sqliteonline.com/) - [[Plataforma On-line para aprender SQL]] - [[TOP]]<br>
 [LearnSQL](https://learnsql.com.br/cadastre-se/) - [[Paga mas é TOP - SE CADASTRE]]<br>
 [Plataforma de execicio](https://platform.stratascratch.com/coding?code_type=1) - [[TENTE ZERAR ESS APLATAFORMA]]<br>
