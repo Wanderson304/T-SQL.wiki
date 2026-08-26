@@ -3,6 +3,7 @@
 
 Associado a [Exercício e SQL](https://github.com/Wanderson304/T-SQL/wiki/Exerc%C3%ADcio-E-SQL) <br>
 
+[Blog do SQL](https://www.youtube.com/@BlogdoSQL/playlists) - Dicas de T-SQL <br>
 [Tech Brothers](https://www.techbrothersit.com/) - [[Vários tutorias]]<br>
 [Vários tutorias T-SQL](https://www.mssqltips.com/sqlservertutorial/160/sql-server-stored-procedure-tutorial/#) - [[Veja a aba T-SQL]] <br>
 
